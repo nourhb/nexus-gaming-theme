@@ -1,5 +1,13 @@
 # Nexus — Gaming Platform WordPress Theme
 
+## Screenshots
+
+![Home](screenshots/home.png)
+
+![Mobile](screenshots/mobile.png)
+
+Static preview rendered from this theme's own front-page template, block patterns, theme.json design system and style.css, without a WordPress install. The site title and menu are placeholders; in WordPress they come from the site settings.
+
 **Nexus** is a high-voltage Full Site Editing (block) theme for gaming platforms, esports teams, game review sites and gaming communities. A dark, neon, HUD-inspired design with ready-made patterns for everything a gaming hub needs: featured games, trending grids, leaderboards, tournaments, reviews, live streams, esports news and more.
 
 - **Author:** Nour El Houda Bouajila
